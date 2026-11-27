@@ -1,0 +1,73 @@
+analyzer:
+  exclude:
+    - build/**
+    - android/**
+    - web/**
+    - linux/**
+include: package:flutter_lints/flutter.yaml
+
+linter:
+  rules:
+    prefer_const_constructors: true
+    prefer_const_literals_to_create_immutables: true
+    avoid_print: true
+    avoid_unnecessary_containers: true
+    avoid_init_to_null: true
+    prefer_is_not_empty: true
+    prefer_is_empty: true
+    sort_child_properties_last: true
+    cascade_invocations: true
+    avoid_empty_else: true
+    avoid_relative_lib_imports: true
+    avoid_types_as_parameter_names: true
+    avoid_types_on_closure_parameters: true
+    prefer_interpolation_to_compose_strings: true
+    prefer_relative_imports: true
+    avoid_function_literals_in_foreach_calls: true
+    avoid_returning_null_for_void: true
+    avoid_returning_this: true
+    avoid_slow_async_io: true
+    avoid_web_libraries_in_flutter: true
+    cancel_subscriptions: true
+    close_sinks: true
+    control_flow_in_finally: true
+    empty_constructor_bodies: true
+    empty_statements: true
+    hash_and_equals: true
+    literal_only_boolean_expressions: true
+    no_adjacent_strings_in_list: true
+    no_duplicate_case_values: true
+    no_leading_underscores_for_local_identifiers: true
+    no_leading_underscores_for_library_prefixes: true
+    no_runtimeType_toString: true
+    null_check_on_nullable_type_parameter: true
+    omit_local_variable_types: true
+    one_member_abstracts: true
+    only_throw_errors: true
+    overridden_fields: true
+    package_names: true
+    package_prefixed_library_names: true
+    prefer_asserts_in_initializer_lists: true
+    prefer_double_quotes: true
+    slash_for_doc_comments: true
+    sort_pub_dependencies: false
+    throw_in_finally: false
+    type_annotate_public_apis: true
+    unawaited_futures: true
+    unnecessary_await_in_return: true
+    unnecessary_brace_in_string_interps: true
+    unnecessary_const: true
+    unnecessary_getters_setters: true
+    unnecessary_new: true
+    unnecessary_overrides: true
+    unnecessary_parenthesis: true
+    unnecessary_statements: true
+    unnecessary_string_escapes: true
+    unnecessary_string_interpolations: true
+    use_build_context_synchronously: false
+    use_colored_box: true
+    use_full_hex_values_for_flutter_colors: true
+    use_is_even_rather_than_modulo: true
+    use_named_constants: true
+    use_rethrow_when_possible: true
+    valid_regexps: true

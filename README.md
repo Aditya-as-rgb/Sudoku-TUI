@@ -1,16 +1,20 @@
 # Sudoku-TUI
 
-A complete Sudoku app for Android with no ads.
-
-## Features
-- 5 themes (Tokyo Night, Gruvbox, Catppuccin, Nord, Solarized Light)
-- 4 difficulty levels
-- Undo, pencil mode, hints
-- Win/loss animations and sound
-- Best time tracking and daily streak
+An ad-free Sudoku game for Android with four difficulty levels, pencil marks, guided hints, sound effects, and automatic save and resume.
 
 ## Install
-Download the latest APK from the [Releases](https://github.com/Aditya-as-rgb/Sudoku-TUI/releases) page.
 
-## Build from source
-Requires Buildozer. Run `buildozer android debug` in the project root.
+Download [Sudoku 1.2.0 for Android](bin/sudoku-flutter-1.2.0.apk). Older builds are available on the [Releases](https://github.com/Aditya-as-rgb/Sudoku-TUI/releases) page.
+
+## Build the Flutter app
+
+With Flutter and the Android SDK installed, run:
+
+```sh
+cd flutter_sudoku
+flutter pub get
+flutter test
+flutter build apk --release
+```
+
+The APK is written to `build/app/outputs/flutter-apk/app-release.apk` inside `flutter_sudoku/`.

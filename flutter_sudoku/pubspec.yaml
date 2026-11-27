@@ -1,0 +1,35 @@
+name: sudoku_flutter
+description: A Sudoku game for Android with no ads.
+publish_to: 'none'
+version: 1.2.0+4003
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_riverpod: ^2.3.0
+  hive: ^2.2.0
+  hive_flutter: ^1.1.0
+  freezed_annotation: ^2.3.0
+  json_annotation: ^4.8.0
+  audioplayers: ^6.0.0
+  vibration: ^3.2.1
+  path_provider: ^2.1.0
+  shared_preferences: ^2.2.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.0
+  build_runner: ^2.3.0
+  hive_generator: ^2.0.0
+  freezed: ^2.3.0
+  json_serializable: ^6.6.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/themes/
+    - assets/sounds/
